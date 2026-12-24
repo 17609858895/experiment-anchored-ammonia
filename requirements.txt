@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+scikit-learn==1.5.1
+lightgbm==4.6.0
+xgboost==3.2.0
+catboost==1.2.10
+shap==0.52.0
+statsmodels
+joblib
+openpyxl
+rasterio
+geopandas

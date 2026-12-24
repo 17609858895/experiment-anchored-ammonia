@@ -1,0 +1,4 @@
+folds,pairs_all_repeats,studies,recovery_mean_of_repeats,recovery_pooled
+random folds,319,105,0.6309657791513242,0.6622465091975085
+"study-held-out folds, same pairs",319,105,0.30292253766083227,0.3313970243274294
+"study-held-out folds, all pairs",3045,160,0.28939655137688897,0.28939655137688897
