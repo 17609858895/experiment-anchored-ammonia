@@ -47,8 +47,11 @@ Use Python 3.12, install the packages with `python -m pip install -r requirement
 | `29_scenario_intervals.py` | Confidence intervals of the forest scenario and of the credited share of abatement |
 | `31_variant_intervals.py` | Confidence intervals of all alternative global estimates and of the direct comparisons |
 | `25_supplementary_tables.py` | Supplementary tables |
+| `generate_paper_figures.py` | Figures 1–7 at printed size, with `figkit.py`, `mainkit.py`, `figs_extra.py`, `strips.py` and `isoicons.py`; written to `figures/` |
 
 Run scripts 10, 14, 03, 11 and 01 first, because the later scripts read their output. Run `30_emission_scale.py` after 16, 17, 19, 21 and 27 and before 18, 20, 23, 29, 31 and 25; it replaces the estimates based on mean log ratios in the tables of 16, 17, 19 and 21 by estimates on the emission scale and keeps the former in columns named `exactlog`. `19_abatement_bootstrap.py` refits the forest 1,000 times and takes several hours. The strength of the shrinkage in `06_effect_learner_variants.py` can be varied with `python 06_effect_learner_variants.py 4 "zero|0.025,zero|0.1,zero|1.0" shrinkage`. In file names and columns, `xu_rf` is the replicated random forest, `graph` is EXACT (network) and `anchor` is EXACT (paired).
+
+Run `generate_paper_figures.py` after all other scripts; `python generate_paper_figures.py Fig04` draws a single figure. The figures use the Arial font.
 
 ## Data sources
 

@@ -11,3 +11,4 @@ joblib
 openpyxl
 rasterio
 geopandas
+matplotlib==3.9.2
